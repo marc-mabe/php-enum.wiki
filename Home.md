@@ -1,1 +1,8 @@
-Welcome to the php-enum wiki!
+API Index
+=========
+
+* MabeEnum
+    * [Enum](MabeEnum-Enum)
+    * [EnumMap](MabeEnum-EnumMap)
+    * [EnumSet](MabeEnum-EnumSet)
+
