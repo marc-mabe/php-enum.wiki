@@ -1,7 +1,7 @@
 MabeEnum\EnumSet
 ===============
 
-EnumSet implementation in base of an integer bit set
+This EnumSet is based on a bitset of a binary string.
 
 
 
