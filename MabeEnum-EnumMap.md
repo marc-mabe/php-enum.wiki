@@ -204,7 +204,7 @@ Attach a new enumerator or overwrite an existing one
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum.md)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
 * $data **mixed**
 
 
@@ -221,7 +221,7 @@ Test if the given enumerator exists
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum.md)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
 
 
 
@@ -237,7 +237,7 @@ Detach an enumerator
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum.md)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
 
 
 
@@ -253,7 +253,7 @@ Get a unique identifier for the given enumerator
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum.md)|scalar**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|scalar**
 
 
 
@@ -269,7 +269,7 @@ Test if the given enumerator exists
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum.md)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
 
 
 
@@ -285,7 +285,7 @@ Get mapped data for the given enumerator
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum.md)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
 
 
 
@@ -301,7 +301,7 @@ Attach a new enumerator or overwrite an existing one
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum.md)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
 * $data **mixed**
 
 
@@ -318,7 +318,7 @@ Detach an existing enumerator
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum.md)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
 
 
 

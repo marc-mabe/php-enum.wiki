@@ -119,7 +119,7 @@ Attach a new enumerator or overwrite an existing one
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum.md)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
 
 
 
@@ -135,7 +135,7 @@ Detach the given enumerator
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum.md)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
 
 
 
@@ -151,7 +151,7 @@ Test if the given enumerator was attached
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum.md)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
 
 
 
@@ -245,7 +245,7 @@ Check if this EnumSet is the same as other
 
 
 #### Arguments
-* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet.md)**
+* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)**
 
 
 
@@ -261,7 +261,7 @@ Check if this EnumSet is a subset of other
 
 
 #### Arguments
-* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet.md)**
+* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)**
 
 
 
@@ -277,7 +277,7 @@ Check if this EnumSet is a superset of other
 
 
 #### Arguments
-* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet.md)**
+* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)**
 
 
 
@@ -293,7 +293,7 @@ Produce a new set with enumerators from both this and other (this | other)
 
 
 #### Arguments
-* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet.md)** - &lt;p&gt;Other EnumSet(s) of the same enumeration to produce the union&lt;/p&gt;
+* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)** - &lt;p&gt;Other EnumSet(s) of the same enumeration to produce the union&lt;/p&gt;
 
 
 
@@ -309,7 +309,7 @@ Produce a new set with enumerators common to both this and other (this & other)
 
 
 #### Arguments
-* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet.md)** - &lt;p&gt;Other EnumSet(s) of the same enumeration to produce the union&lt;/p&gt;
+* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)** - &lt;p&gt;Other EnumSet(s) of the same enumeration to produce the union&lt;/p&gt;
 
 
 
@@ -325,7 +325,7 @@ Produce a new set with enumerators in this but not in other (this - other)
 
 
 #### Arguments
-* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet.md)** - &lt;p&gt;Other EnumSet(s) of the same enumeration to produce the union&lt;/p&gt;
+* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)** - &lt;p&gt;Other EnumSet(s) of the same enumeration to produce the union&lt;/p&gt;
 
 
 
@@ -341,7 +341,7 @@ Produce a new set with enumerators in either this and other but not in both (thi
 
 
 #### Arguments
-* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet.md)** - &lt;p&gt;Other EnumSet(s) of the same enumeration to produce the union&lt;/p&gt;
+* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)** - &lt;p&gt;Other EnumSet(s) of the same enumeration to produce the union&lt;/p&gt;
 
 
 
