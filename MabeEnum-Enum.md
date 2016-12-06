@@ -209,57 +209,6 @@ Get an enumerator instance of the given value or instance
 
 
 
-### byValue
-
-    static MabeEnum\Enum::byValue(mixed $value)
-
-Get an enumerator instance by the given value
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $value **mixed**
-
-
-
-### byName
-
-    static MabeEnum\Enum::byName(string $name)
-
-Get an enumerator instance by the given name
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $name **string** - &lt;p&gt;The name of the enumerator&lt;/p&gt;
-
-
-
-### byOrdinal
-
-    static MabeEnum\Enum::byOrdinal(integer $ordinal)
-
-Get an enumeration instance by the given ordinal number
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $ordinal **integer** - &lt;p&gt;The ordinal number or the enumerator&lt;/p&gt;
-
-
-
 ### getByName
 
     static MabeEnum\Enum::getByName(string $name)

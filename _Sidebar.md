@@ -2,7 +2,7 @@ API Index
 =========
 
 * MabeEnum
-    * [EnumMap](MabeEnum-EnumMap)
     * [Enum](MabeEnum-Enum)
+    * [EnumMap](MabeEnum-EnumMap)
     * [EnumSet](MabeEnum-EnumSet)
 
