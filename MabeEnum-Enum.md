@@ -271,6 +271,48 @@ Get a list of enumerator instances ordered by ordinal number
 
 
 
+### getValues
+
+    array<mixed,mixed> MabeEnum\Enum::getValues()
+
+Get a list of enumerator values ordered by ordinal number
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+
+### getNames
+
+    array<mixed,string> MabeEnum\Enum::getNames()
+
+Get a list of enumerator names ordered by ordinal number
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+
+### getOrdinals
+
+    mixed MabeEnum\Enum::getOrdinals()
+
+
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+
+
 ### getConstants
 
     array MabeEnum\Enum::getConstants()
