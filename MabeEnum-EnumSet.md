@@ -28,17 +28,6 @@ The classname of the Enumeration
 * Visibility: **private**
 
 
-### $bitset
-
-    private string $bitset
-
-BitSet of all attached enumerations in little endian
-
-
-
-* Visibility: **private**
-
-
 ### $ordinal
 
     private integer $ordinal
@@ -55,6 +44,105 @@ Ordinal number of current iterator position
     private integer $ordinalMax
 
 Highest possible ordinal number
+
+
+
+* Visibility: **private**
+
+
+### $bitset
+
+    private integer $bitset
+
+Integer or binary (little endian) bitset
+
+
+
+* Visibility: **private**
+
+
+### $fnDoRewind
+
+    private mixed $fnDoRewind = 'doRewindInt'
+
+
+
+
+
+* Visibility: **private**
+
+
+### $fnDoCount
+
+    private mixed $fnDoCount = 'doCountInt'
+
+
+
+
+
+* Visibility: **private**
+
+
+### $fnDoGetOrdinals
+
+    private mixed $fnDoGetOrdinals = 'doGetOrdinalsInt'
+
+
+
+
+
+* Visibility: **private**
+
+
+### $fnDoGetBit
+
+    private mixed $fnDoGetBit = 'doGetBitInt'
+
+
+
+
+
+* Visibility: **private**
+
+
+### $fnDoSetBit
+
+    private mixed $fnDoSetBit = 'doSetBitInt'
+
+
+
+
+
+* Visibility: **private**
+
+
+### $fnDoUnsetBit
+
+    private mixed $fnDoUnsetBit = 'doUnsetBitInt'
+
+
+
+
+
+* Visibility: **private**
+
+
+### $fnDoGetBinaryBitsetLe
+
+    private mixed $fnDoGetBinaryBitsetLe = 'doGetBinaryBitsetLeInt'
+
+
+
+
+
+* Visibility: **private**
+
+
+### $fnDoSetBinaryBitsetLe
+
+    private mixed $fnDoSetBinaryBitsetLe = 'doSetBinaryBitsetLeInt'
+
+
 
 
 
@@ -78,19 +166,6 @@ Constructor
 
 #### Arguments
 * $enumeration **string** - &lt;p&gt;The classname of the enumeration&lt;/p&gt;
-
-
-
-### getEnumClass
-
-    string MabeEnum\EnumSet::getEnumClass()
-
-Get the classname of enumeration this set is for
-
-
-
-* Visibility: **public**
-
 
 
 
@@ -200,9 +275,39 @@ If no valid iterator position is found the iterator position will be the last po
 
 Go to the first valid iterator position.
 
-If no valid iterator position in found the iterator position will be 0.
+If no valid iterator position was found the iterator position will be 0.
 
 * Visibility: **public**
+
+
+
+
+### doRewindBin
+
+    void MabeEnum\EnumSet::doRewindBin()
+
+Go to the first valid iterator position.
+
+If no valid iterator position was found the iterator position will be 0.
+
+This is the binary bitset implementation.
+
+* Visibility: **private**
+
+
+
+
+### doRewindInt
+
+    void MabeEnum\EnumSet::doRewindInt()
+
+Go to the first valid iterator position.
+
+If no valid iterator position was found the iterator position will be 0.
+
+This is the binary bitset implementation.
+
+* Visibility: **private**
 
 
 
@@ -229,6 +334,32 @@ Count the number of elements
 
 
 * Visibility: **public**
+
+
+
+
+### doCountBin
+
+    integer MabeEnum\EnumSet::doCountBin()
+
+Count the number of elements.
+
+This is the binary bitset implementation.
+
+* Visibility: **private**
+
+
+
+
+### doCountInt
+
+    integer MabeEnum\EnumSet::doCountInt()
+
+Count the number of elements.
+
+This is the integer bitset implementation.
+
+* Visibility: **private**
 
 
 
@@ -293,7 +424,7 @@ Produce a new set with enumerators from both this and other (this | other)
 
 
 #### Arguments
-* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)** - &lt;p&gt;Other EnumSet(s) of the same enumeration to produce the union&lt;/p&gt;
+* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)** - &lt;p&gt;EnumSet of the same enumeration to produce the union&lt;/p&gt;
 
 
 
@@ -309,7 +440,7 @@ Produce a new set with enumerators common to both this and other (this & other)
 
 
 #### Arguments
-* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)** - &lt;p&gt;Other EnumSet(s) of the same enumeration to produce the union&lt;/p&gt;
+* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)** - &lt;p&gt;EnumSet of the same enumeration to produce the intersect&lt;/p&gt;
 
 
 
@@ -325,7 +456,7 @@ Produce a new set with enumerators in this but not in other (this - other)
 
 
 #### Arguments
-* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)** - &lt;p&gt;Other EnumSet(s) of the same enumeration to produce the union&lt;/p&gt;
+* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)** - &lt;p&gt;EnumSet of the same enumeration to produce the diff&lt;/p&gt;
 
 
 
@@ -333,7 +464,7 @@ Produce a new set with enumerators in this but not in other (this - other)
 
     \MabeEnum\EnumSet MabeEnum\EnumSet::symDiff(\MabeEnum\EnumSet $other)
 
-Produce a new set with enumerators in either this and other but not in both (this ^ (other | other))
+Produce a new set with enumerators in either this and other but not in both (this ^ other)
 
 
 
@@ -341,7 +472,7 @@ Produce a new set with enumerators in either this and other but not in both (thi
 
 
 #### Arguments
-* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)** - &lt;p&gt;Other EnumSet(s) of the same enumeration to produce the union&lt;/p&gt;
+* $other **[MabeEnum\EnumSet](MabeEnum-EnumSet)** - &lt;p&gt;EnumSet of the same enumeration to produce the symmetric difference&lt;/p&gt;
 
 
 
@@ -354,6 +485,32 @@ Get ordinal numbers of the defined enumerators as array
 
 
 * Visibility: **public**
+
+
+
+
+### doGetOrdinalsBin
+
+    array<mixed,integer> MabeEnum\EnumSet::doGetOrdinalsBin()
+
+Get ordinal numbers of the defined enumerators as array.
+
+This is the binary bitset implementation.
+
+* Visibility: **private**
+
+
+
+
+### doGetOrdinalsInt
+
+    array<mixed,integer> MabeEnum\EnumSet::doGetOrdinalsInt()
+
+Get ordinal numbers of the defined enumerators as array.
+
+This is the integer bitset implementation.
+
+* Visibility: **private**
 
 
 
@@ -410,6 +567,32 @@ Get binary bitset in little-endian order
 
 
 
+### doGetBinaryBitsetLeBin
+
+    string MabeEnum\EnumSet::doGetBinaryBitsetLeBin()
+
+Get binary bitset in little-endian order.
+
+This is the binary bitset implementation.
+
+* Visibility: **private**
+
+
+
+
+### doGetBinaryBitsetLeInt
+
+    string MabeEnum\EnumSet::doGetBinaryBitsetLeInt()
+
+Get binary bitset in little-endian order.
+
+This is the integer bitset implementation.
+
+* Visibility: **private**
+
+
+
+
 ### setBinaryBitsetLe
 
     void MabeEnum\EnumSet::setBinaryBitsetLe(string $bitset)
@@ -419,6 +602,38 @@ Set binary bitset in little-endian order
 NOTE: It resets the current position of the iterator
 
 * Visibility: **public**
+
+
+#### Arguments
+* $bitset **string**
+
+
+
+### doSetBinaryBitsetLeBin
+
+    void MabeEnum\EnumSet::doSetBinaryBitsetLeBin(string $bitset)
+
+Set binary bitset in little-endian order
+
+NOTE: It resets the current position of the iterator
+
+* Visibility: **private**
+
+
+#### Arguments
+* $bitset **string**
+
+
+
+### doSetBinaryBitsetLeInt
+
+    void MabeEnum\EnumSet::doSetBinaryBitsetLeInt(string $bitset)
+
+Set binary bitset in little-endian order
+
+NOTE: It resets the current position of the iterator
+
+* Visibility: **private**
 
 
 #### Arguments
@@ -455,79 +670,131 @@ NOTE: It resets the current position of the iterator
 
 
 
-### getBitset
-
-    string MabeEnum\EnumSet::getBitset()
-
-Get the binary bitset
-
-
-
-* Visibility: **public**
-
-
-
-
-### setBitset
-
-    void MabeEnum\EnumSet::setBitset(string $bitset)
-
-Set the bitset.
-
-NOTE: It resets the current position of the iterator
-
-* Visibility: **public**
-
-
-#### Arguments
-* $bitset **string** - &lt;p&gt;The binary bitset in big-endian order&lt;/p&gt;
-
-
-
 ### getBit
 
-    boolean MabeEnum\EnumSet::getBit($ordinal)
+    boolean MabeEnum\EnumSet::getBit(integer $ordinal)
 
 Get a bit at the given ordinal number
 
 
 
+* Visibility: **public**
+
+
+#### Arguments
+* $ordinal **integer** - &lt;p&gt;Ordinal number of bit to get&lt;/p&gt;
+
+
+
+### doGetBitBin
+
+    boolean MabeEnum\EnumSet::doGetBitBin(integer $ordinal)
+
+Get a bit at the given ordinal number.
+
+This is the binary bitset implementation.
+
 * Visibility: **private**
 
 
 #### Arguments
-* $ordinal **mixed** - &lt;p&gt;int Ordinal number of bit to get&lt;/p&gt;
+* $ordinal **integer** - &lt;p&gt;Ordinal number of bit to get&lt;/p&gt;
+
+
+
+### doGetBitInt
+
+    boolean MabeEnum\EnumSet::doGetBitInt(integer $ordinal)
+
+Get a bit at the given ordinal number.
+
+This is the integer bitset implementation.
+
+* Visibility: **private**
+
+
+#### Arguments
+* $ordinal **integer** - &lt;p&gt;Ordinal number of bit to get&lt;/p&gt;
 
 
 
 ### setBit
 
-    void MabeEnum\EnumSet::setBit($ordinal)
+    void MabeEnum\EnumSet::setBit(integer $ordinal, boolean $bit)
 
 Set a bit at the given ordinal number
 
 
 
+* Visibility: **public**
+
+
+#### Arguments
+* $ordinal **integer** - &lt;p&gt;Ordnal number of bit to set&lt;/p&gt;
+* $bit **boolean** - &lt;p&gt;The bit to set&lt;/p&gt;
+
+
+
+### doSetBitBin
+
+    void MabeEnum\EnumSet::doSetBitBin(integer $ordinal)
+
+Set a bit at the given ordinal number.
+
+This is the binary bitset implementation.
+
 * Visibility: **private**
 
 
 #### Arguments
-* $ordinal **mixed** - &lt;p&gt;int Ordnal number of bit to set&lt;/p&gt;
+* $ordinal **integer** - &lt;p&gt;Ordnal number of bit to set&lt;/p&gt;
 
 
 
-### unsetBit
+### doSetBitInt
 
-    void MabeEnum\EnumSet::unsetBit($ordinal)
+    void MabeEnum\EnumSet::doSetBitInt(integer $ordinal)
 
-Unset a bit at the given ordinal number
+Set a bit at the given ordinal number.
 
-
+This is the binary bitset implementation.
 
 * Visibility: **private**
 
 
 #### Arguments
-* $ordinal **mixed** - &lt;p&gt;int Ordinal number of bit to unset&lt;/p&gt;
+* $ordinal **integer** - &lt;p&gt;Ordnal number of bit to set&lt;/p&gt;
+
+
+
+### doUnsetBitBin
+
+    void MabeEnum\EnumSet::doUnsetBitBin(integer $ordinal)
+
+Unset a bit at the given ordinal number.
+
+This is the binary bitset implementation.
+
+* Visibility: **private**
+
+
+#### Arguments
+* $ordinal **integer** - &lt;p&gt;Ordinal number of bit to unset&lt;/p&gt;
+
+
+
+### doUnsetBitInt
+
+    void MabeEnum\EnumSet::doUnsetBitInt(integer $ordinal)
+
+Unset a bit at the given ordinal number.
+
+This is the integer bitset implementation.
+
+* Visibility: **private**
+
+
+#### Arguments
+* $ordinal **integer** - &lt;p&gt;Ordinal number of bit to unset&lt;/p&gt;
 
 

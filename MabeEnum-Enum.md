@@ -44,7 +44,19 @@ The ordinal number of the enumerator
 
     private array $constants = array()
 
-An array of available constants by class
+A map of enumerator names and values by enumeration class
+
+
+
+* Visibility: **private**
+* This property is **static**.
+
+
+### $names
+
+    private array $names = array()
+
+A List of of available enumerator names by enumeration class
 
 
 
@@ -260,54 +272,6 @@ Get an enumeration instance by the given ordinal number
 
 
 
-### getByName
-
-    static MabeEnum\Enum::getByName(string $name)
-
-Get an enumerator instance by the given name
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $name **string** - &lt;p&gt;The name of the enumerator&lt;/p&gt;
-
-
-
-### getByOrdinal
-
-    static MabeEnum\Enum::getByOrdinal(integer $ordinal)
-
-Get an enumeration instance by the given ordinal number
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $ordinal **integer** - &lt;p&gt;The ordinal number or the enumerator&lt;/p&gt;
-
-
-
-### clear
-
-    void MabeEnum\Enum::clear()
-
-Clear all instantiated enumerators of the called class
-
-NOTE: This can break singleton behavior ... use it with caution!
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
 ### getEnumerators
 
     array<mixed,static> MabeEnum\Enum::getEnumerators()
@@ -399,7 +363,7 @@ Is the given enumerator part of this enumeration
 
     array MabeEnum\Enum::detectConstants(string $class)
 
-Detect all available constants by the given class
+Detect all public available constants of given enumeration class
 
 
 
