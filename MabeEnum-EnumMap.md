@@ -112,22 +112,6 @@ Detach an enumerator
 
 
 
-### getHash
-
-    string MabeEnum\EnumMap::getHash(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
-
-Get a unique identifier for the given enumerator
-
-
-
-* Visibility: **public**
-
-
-#### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
-
-
-
 ### offsetExists
 
     boolean MabeEnum\EnumMap::offsetExists(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
