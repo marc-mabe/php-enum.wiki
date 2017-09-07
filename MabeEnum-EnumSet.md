@@ -1,7 +1,8 @@
 MabeEnum\EnumSet
 ===============
 
-This EnumSet is based on a bitset of a binary string.
+A set of enumerators of the given enumeration (EnumSet&lt;T&gt;)
+based on an integer or binary bitset depending of given enumeration size.
 
 
 

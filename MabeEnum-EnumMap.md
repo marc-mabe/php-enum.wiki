@@ -1,7 +1,8 @@
 MabeEnum\EnumMap
 ===============
 
-EnumMap implementation in base of SplObjectStorage
+A map of enumerator keys of the given enumeration (EnumMap&lt;T&gt;)
+based on SplObjectStorage
 
 
 
@@ -100,22 +101,6 @@ Test if the given enumerator exists
     void MabeEnum\EnumMap::detach(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
 
 Detach an enumerator
-
-
-
-* Visibility: **public**
-
-
-#### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
-
-
-
-### getHash
-
-    string MabeEnum\EnumMap::getHash(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
-
-Get a unique identifier for the given enumerator
 
 
 
