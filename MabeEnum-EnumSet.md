@@ -317,7 +317,7 @@ This is the binary bitset implementation.
 
     boolean MabeEnum\EnumSet::valid()
 
-Test if the iterator in a valid state
+Test if the iterator is in a valid state
 
 
 
