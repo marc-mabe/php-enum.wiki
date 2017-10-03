@@ -1,14 +1,16 @@
 MabeEnum\EnumMap
 ===============
 
-A map of enumerators (EnumMap&lt;T&gt;) and mixed values.
+A map of enumerator keys of the given enumeration (EnumMap&lt;T&gt;)
+based on SplObjectStorage
 
 
 
 
 * Class name: EnumMap
 * Namespace: MabeEnum
-* This class implements: ArrayAccess, Countable, Iterator
+* Parent class: SplObjectStorage
+
 
 
 
@@ -22,39 +24,6 @@ Properties
     private string $enumeration
 
 The classname of the enumeration type
-
-
-
-* Visibility: **private**
-
-
-### $map
-
-    private array $map = array()
-
-Internal map of ordinal number and value
-
-
-
-* Visibility: **private**
-
-
-### $ordinals
-
-    private array<mixed,integer> $ordinals = array()
-
-List of ordinal numbers
-
-
-
-* Visibility: **private**
-
-
-### $pos
-
-    private integer $pos
-
-Current iterator position
 
 
 
@@ -226,58 +195,6 @@ Get the current value
     \MabeEnum\Enum|null MabeEnum\EnumMap::key()
 
 Get the current key
-
-
-
-* Visibility: **public**
-
-
-
-
-### rewind
-
-    void MabeEnum\EnumMap::rewind()
-
-Reset the iterator position to zero.
-
-
-
-* Visibility: **public**
-
-
-
-
-### next
-
-    void MabeEnum\EnumMap::next()
-
-Increment the iterator position by one.
-
-
-
-* Visibility: **public**
-
-
-
-
-### valid
-
-    boolean MabeEnum\EnumMap::valid()
-
-Test if the iterator is in a valid state
-
-
-
-* Visibility: **public**
-
-
-
-
-### count
-
-    integer MabeEnum\EnumMap::count()
-
-Count the number of elements
 
 
 

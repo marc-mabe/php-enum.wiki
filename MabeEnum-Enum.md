@@ -56,7 +56,7 @@ A map of enumerator names and values by enumeration class
 
     private array $names = array()
 
-A List of of available enumerator names by enumeration class
+A List of available enumerator names by enumeration class
 
 
 
