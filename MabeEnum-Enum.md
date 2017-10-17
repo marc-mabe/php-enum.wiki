@@ -206,9 +206,9 @@ Compare this enumerator against another and check if it's the same.
 
 ### get
 
-    static MabeEnum\Enum::get(static|null|boolean|integer|float|string $value)
+    static MabeEnum\Enum::get(static|null|boolean|integer|float|string $enumerator)
 
-Get an enumerator instance of the given value or instance
+Get an enumerator instance of the given enumerator value or instance
 
 
 
@@ -217,7 +217,7 @@ Get an enumerator instance of the given value or instance
 
 
 #### Arguments
-* $value **static|null|boolean|integer|float|string**
+* $enumerator **static|null|boolean|integer|float|string**
 
 
 
