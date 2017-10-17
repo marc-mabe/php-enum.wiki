@@ -187,7 +187,7 @@ Get mapped data for the given enumerator
 
 ### offsetSet
 
-    void MabeEnum\EnumMap::offsetSet(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator, $value)
+    void MabeEnum\EnumMap::offsetSet(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator, mixed $value)
 
 Attach a new enumerator or overwrite an existing one
 
