@@ -376,6 +376,23 @@ Detect all public available constants of given enumeration class
 
 
 
+### assertNonAmbiguous
+
+    boolean MabeEnum\Enum::assertNonAmbiguous(string $class)
+
+Assert that the given enumeration class doesn't define ambiguous enumerator values
+
+
+
+* Visibility: **private**
+* This method is **static**.
+
+
+#### Arguments
+* $class **string**
+
+
+
 ### __callStatic
 
     static MabeEnum\Enum::__callStatic(string $method, array $args)
