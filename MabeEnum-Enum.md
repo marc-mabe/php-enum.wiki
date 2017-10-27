@@ -376,9 +376,9 @@ Detect all public available constants of given enumeration class
 
 
 
-### assertNonAmbiguous
+### noAmbiguousValues
 
-    boolean MabeEnum\Enum::assertNonAmbiguous(string $class)
+    boolean MabeEnum\Enum::noAmbiguousValues(array $constants)
 
 Assert that the given enumeration class doesn't define ambiguous enumerator values
 
@@ -389,7 +389,7 @@ Assert that the given enumeration class doesn't define ambiguous enumerator valu
 
 
 #### Arguments
-* $class **string**
+* $constants **array**
 
 
 
