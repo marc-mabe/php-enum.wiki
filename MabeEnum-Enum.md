@@ -316,9 +316,9 @@ Get a list of enumerator names ordered by ordinal number
 
 ### getOrdinals
 
-    mixed MabeEnum\Enum::getOrdinals()
+    array<mixed,integer> MabeEnum\Enum::getOrdinals()
 
-
+Get a list of enumerator ordinal numbers
 
 
 
