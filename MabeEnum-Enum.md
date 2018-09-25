@@ -407,7 +407,7 @@ with the same name of a defined enumerator.
 
 
 #### Arguments
-* $method **string** - &lt;p&gt;The name of the enumeraotr (called as method)&lt;/p&gt;
+* $method **string** - &lt;p&gt;The name of the enumerator (called as method)&lt;/p&gt;
 * $args **array** - &lt;p&gt;There should be no arguments&lt;/p&gt;
 
 
