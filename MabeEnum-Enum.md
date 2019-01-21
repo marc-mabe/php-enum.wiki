@@ -82,7 +82,7 @@ Methods
 
 ### __construct
 
-    mixed MabeEnum\Enum::__construct(null|boolean|integer|float|string $value, integer|null $ordinal)
+    mixed MabeEnum\Enum::__construct(null|boolean|integer|float|string|array $value, integer|null $ordinal)
 
 Constructor
 
@@ -92,7 +92,7 @@ Constructor
 
 
 #### Arguments
-* $value **null|boolean|integer|float|string** - &lt;p&gt;The value of the enumerator&lt;/p&gt;
+* $value **null|boolean|integer|float|string|array** - &lt;p&gt;The value of the enumerator&lt;/p&gt;
 * $ordinal **integer|null** - &lt;p&gt;The ordinal number of the enumerator&lt;/p&gt;
 
 
@@ -151,7 +151,7 @@ Get the name of the enumerator
 
 ### getValue
 
-    null|boolean|integer|float|string MabeEnum\Enum::getValue()
+    null|boolean|integer|float|string|array MabeEnum\Enum::getValue()
 
 Get the value of the enumerator
 
@@ -206,7 +206,7 @@ Compare this enumerator against another and check if it's the same.
 
 ### get
 
-    static MabeEnum\Enum::get(static|null|boolean|integer|float|string $enumerator)
+    static MabeEnum\Enum::get(static|null|boolean|integer|float|string|array $enumerator)
 
 Get an enumerator instance of the given enumerator value or instance
 
@@ -217,7 +217,7 @@ Get an enumerator instance of the given enumerator value or instance
 
 
 #### Arguments
-* $enumerator **static|null|boolean|integer|float|string**
+* $enumerator **static|null|boolean|integer|float|string|array**
 
 
 
@@ -344,7 +344,7 @@ Get all available constants of the called class
 
 ### has
 
-    boolean MabeEnum\Enum::has(static|null|boolean|integer|float|string $value)
+    boolean MabeEnum\Enum::has(static|null|boolean|integer|float|string|array $value)
 
 Is the given enumerator part of this enumeration
 
@@ -355,7 +355,7 @@ Is the given enumerator part of this enumeration
 
 
 #### Arguments
-* $value **static|null|boolean|integer|float|string**
+* $value **static|null|boolean|integer|float|string|array**
 
 
 

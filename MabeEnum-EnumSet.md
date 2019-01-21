@@ -185,7 +185,7 @@ Get the classname of the enumeration
 
 ### attach
 
-    void MabeEnum\EnumSet::attach(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
+    void MabeEnum\EnumSet::attach(\MabeEnum\Enum|null|boolean|integer|float|string|array $enumerator)
 
 Attach a new enumerator or overwrite an existing one
 
@@ -195,13 +195,13 @@ Attach a new enumerator or overwrite an existing one
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string|array**
 
 
 
 ### detach
 
-    void MabeEnum\EnumSet::detach(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
+    void MabeEnum\EnumSet::detach(\MabeEnum\Enum|null|boolean|integer|float|string|array $enumerator)
 
 Detach the given enumerator
 
@@ -211,13 +211,13 @@ Detach the given enumerator
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string|array**
 
 
 
 ### contains
 
-    boolean MabeEnum\EnumSet::contains(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
+    boolean MabeEnum\EnumSet::contains(\MabeEnum\Enum|null|boolean|integer|float|string|array $enumerator)
 
 Test if the given enumerator was attached
 
@@ -227,7 +227,7 @@ Test if the given enumerator was attached
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string|array**
 
 
 

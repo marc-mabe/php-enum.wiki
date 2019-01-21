@@ -122,7 +122,7 @@ Get a list of map values
 
 ### search
 
-    \MabeEnum\Enum|null MabeEnum\EnumMap::search(mixed $value, boolean $strict)
+    \MabeEnum\Enum|null MabeEnum\EnumMap::search(null|boolean|integer|float|string|array $value, boolean $strict)
 
 Search for the given value
 
@@ -132,14 +132,14 @@ Search for the given value
 
 
 #### Arguments
-* $value **mixed**
+* $value **null|boolean|integer|float|string|array**
 * $strict **boolean** - &lt;p&gt;Use strict type comparison&lt;/p&gt;
 
 
 
 ### contains
 
-    boolean MabeEnum\EnumMap::contains(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
+    boolean MabeEnum\EnumMap::contains(\MabeEnum\Enum|null|boolean|integer|float|string|array $enumerator)
 
 Test if the given enumerator exists
 
@@ -149,13 +149,13 @@ Test if the given enumerator exists
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string|array**
 
 
 
 ### offsetExists
 
-    boolean MabeEnum\EnumMap::offsetExists(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
+    boolean MabeEnum\EnumMap::offsetExists(\MabeEnum\Enum|null|boolean|integer|float|string|array $enumerator)
 
 Test if the given enumerator key exists and is not NULL
 
@@ -165,13 +165,13 @@ Test if the given enumerator key exists and is not NULL
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string|array**
 
 
 
 ### offsetGet
 
-    mixed MabeEnum\EnumMap::offsetGet(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
+    mixed MabeEnum\EnumMap::offsetGet(\MabeEnum\Enum|null|boolean|integer|float|string|array $enumerator)
 
 Get mapped data for the given enumerator
 
@@ -181,13 +181,13 @@ Get mapped data for the given enumerator
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string|array**
 
 
 
 ### offsetSet
 
-    void MabeEnum\EnumMap::offsetSet(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator, mixed $value)
+    void MabeEnum\EnumMap::offsetSet(\MabeEnum\Enum|null|boolean|integer|float|string|array $enumerator, mixed $value)
 
 Attach a new enumerator or overwrite an existing one
 
@@ -197,14 +197,14 @@ Attach a new enumerator or overwrite an existing one
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string|array**
 * $value **mixed**
 
 
 
 ### offsetUnset
 
-    void MabeEnum\EnumMap::offsetUnset(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
+    void MabeEnum\EnumMap::offsetUnset(\MabeEnum\Enum|null|boolean|integer|float|string|array $enumerator)
 
 Detach an existing enumerator
 
@@ -214,7 +214,7 @@ Detach an existing enumerator
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string|array**
 
 
 
