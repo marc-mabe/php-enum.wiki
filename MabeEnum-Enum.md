@@ -344,9 +344,9 @@ Get all available constants of the called class
 
 ### has
 
-    boolean MabeEnum\Enum::has(static|null|boolean|integer|float|string $value)
+    boolean MabeEnum\Enum::has($enumerator)
 
-Is the given enumerator part of this enumeration
+Test if the given enumerator is part of this enumeration
 
 
 
@@ -355,7 +355,41 @@ Is the given enumerator part of this enumeration
 
 
 #### Arguments
-* $value **static|null|boolean|integer|float|string**
+* $enumerator **mixed**
+
+
+
+### hasValue
+
+    boolean MabeEnum\Enum::hasValue(null|boolean|integer|float|string $value)
+
+Test if the given enumerator value is part of this enumeration
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* $value **null|boolean|integer|float|string**
+
+
+
+### hasName
+
+    boolean MabeEnum\Enum::hasName(string $name)
+
+Test if the given enumerator name is part of this enumeration
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* $name **string**
 
 
 
