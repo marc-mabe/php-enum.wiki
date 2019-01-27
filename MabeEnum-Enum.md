@@ -344,7 +344,7 @@ Get all available constants of the called class
 
 ### has
 
-    boolean MabeEnum\Enum::has($enumerator)
+    boolean MabeEnum\Enum::has(static|null|boolean|integer|float|string|array $enumerator)
 
 Test if the given enumerator is part of this enumeration
 
@@ -355,7 +355,7 @@ Test if the given enumerator is part of this enumeration
 
 
 #### Arguments
-* $enumerator **mixed**
+* $enumerator **static|null|boolean|integer|float|string|array**
 
 
 
