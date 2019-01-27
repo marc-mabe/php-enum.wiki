@@ -122,7 +122,7 @@ Get a list of map values
 
 ### search
 
-    \MabeEnum\Enum|null MabeEnum\EnumMap::search(null|boolean|integer|float|string|array $value, boolean $strict)
+    \MabeEnum\Enum|null MabeEnum\EnumMap::search(mixed $value, boolean $strict)
 
 Search for the given value
 
@@ -132,7 +132,7 @@ Search for the given value
 
 
 #### Arguments
-* $value **null|boolean|integer|float|string|array**
+* $value **mixed**
 * $strict **boolean** - &lt;p&gt;Use strict type comparison&lt;/p&gt;
 
 
