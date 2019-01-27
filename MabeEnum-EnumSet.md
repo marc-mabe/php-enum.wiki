@@ -518,7 +518,7 @@ This is the integer bitset implementation.
 
 ### getValues
 
-    array<mixed,null>|array<mixed,boolean>|array<mixed,integer>|array<mixed,float>|array<mixed,string> MabeEnum\EnumSet::getValues()
+    array<mixed,mixed> MabeEnum\EnumSet::getValues()
 
 Get values of the defined enumerators as array
 
