@@ -361,7 +361,7 @@ Test if the given enumerator is part of this enumeration
 
 ### hasValue
 
-    boolean MabeEnum\Enum::hasValue(null|boolean|integer|float|string $value)
+    boolean MabeEnum\Enum::hasValue(null|boolean|integer|float|string|array $value)
 
 Test if the given enumerator value is part of this enumeration
 
@@ -372,7 +372,7 @@ Test if the given enumerator value is part of this enumeration
 
 
 #### Arguments
-* $value **null|boolean|integer|float|string**
+* $value **null|boolean|integer|float|string|array**
 
 
 
