@@ -731,7 +731,7 @@ Set a bit at the given ordinal number
 
 
 #### Arguments
-* $ordinal **integer** - &lt;p&gt;Ordnal number of bit to set&lt;/p&gt;
+* $ordinal **integer** - &lt;p&gt;Ordinal number of bit to set&lt;/p&gt;
 * $bit **boolean** - &lt;p&gt;The bit to set&lt;/p&gt;
 
 
@@ -748,7 +748,7 @@ This is the binary bitset implementation.
 
 
 #### Arguments
-* $ordinal **integer** - &lt;p&gt;Ordnal number of bit to set&lt;/p&gt;
+* $ordinal **integer** - &lt;p&gt;Ordinal number of bit to set&lt;/p&gt;
 
 
 
@@ -764,7 +764,7 @@ This is the binary bitset implementation.
 
 
 #### Arguments
-* $ordinal **integer** - &lt;p&gt;Ordnal number of bit to set&lt;/p&gt;
+* $ordinal **integer** - &lt;p&gt;Ordinal number of bit to set&lt;/p&gt;
 
 
 
