@@ -223,7 +223,7 @@ Get an enumerator instance of the given enumerator value or instance
 
 ### byValue
 
-    static MabeEnum\Enum::byValue(mixed $value)
+    static MabeEnum\Enum::byValue(null|boolean|integer|float|string|array $value)
 
 Get an enumerator instance by the given value
 
@@ -234,7 +234,7 @@ Get an enumerator instance by the given value
 
 
 #### Arguments
-* $value **mixed**
+* $value **null|boolean|integer|float|string|array**
 
 
 
