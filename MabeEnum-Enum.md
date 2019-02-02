@@ -1,7 +1,7 @@
 MabeEnum\Enum
 ===============
 
-Class to implement enumerations for PHP 5 (without SplEnum)
+Abstract base enumeration class.
 
 
 
@@ -190,7 +190,7 @@ Get the ordinal number of the enumerator
 
 ### is
 
-    boolean MabeEnum\Enum::is(mixed $enumerator)
+    boolean MabeEnum\Enum::is(static|null|boolean|integer|float|string|array $enumerator)
 
 Compare this enumerator against another and check if it's the same.
 
@@ -200,7 +200,7 @@ Compare this enumerator against another and check if it's the same.
 
 
 #### Arguments
-* $enumerator **mixed**
+* $enumerator **static|null|boolean|integer|float|string|array** - &lt;p&gt;An enumerator object or value&lt;/p&gt;
 
 
 
@@ -217,7 +217,7 @@ Get an enumerator instance of the given enumerator value or instance
 
 
 #### Arguments
-* $enumerator **static|null|boolean|integer|float|string|array**
+* $enumerator **static|null|boolean|integer|float|string|array** - &lt;p&gt;An enumerator object or value&lt;/p&gt;
 
 
 
@@ -234,7 +234,7 @@ Get an enumerator instance by the given value
 
 
 #### Arguments
-* $value **null|boolean|integer|float|string|array**
+* $value **null|boolean|integer|float|string|array** - &lt;p&gt;The value of the enumerator&lt;/p&gt;
 
 
 
@@ -268,7 +268,7 @@ Get an enumeration instance by the given ordinal number
 
 
 #### Arguments
-* $ordinal **integer** - &lt;p&gt;The ordinal number or the enumerator&lt;/p&gt;
+* $ordinal **integer** - &lt;p&gt;The ordinal number of the enumerator&lt;/p&gt;
 
 
 
