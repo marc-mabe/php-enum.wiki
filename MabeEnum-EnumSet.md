@@ -185,7 +185,7 @@ Get the classname of the enumeration
 
 ### attach
 
-    void MabeEnum\EnumSet::attach(\MabeEnum\Enum|null|boolean|integer|float|string|array $enumerator)
+    void MabeEnum\EnumSet::attach(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
 
 Attach a new enumerator or overwrite an existing one
 
@@ -195,13 +195,13 @@ Attach a new enumerator or overwrite an existing one
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string|array**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
 
 
 
 ### detach
 
-    void MabeEnum\EnumSet::detach(\MabeEnum\Enum|null|boolean|integer|float|string|array $enumerator)
+    void MabeEnum\EnumSet::detach(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
 
 Detach the given enumerator
 
@@ -211,13 +211,13 @@ Detach the given enumerator
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string|array**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
 
 
 
 ### contains
 
-    boolean MabeEnum\EnumSet::contains(\MabeEnum\Enum|null|boolean|integer|float|string|array $enumerator)
+    boolean MabeEnum\EnumSet::contains(\MabeEnum\Enum|null|boolean|integer|float|string $enumerator)
 
 Test if the given enumerator was attached
 
@@ -227,7 +227,7 @@ Test if the given enumerator was attached
 
 
 #### Arguments
-* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string|array**
+* $enumerator **[MabeEnum\Enum](MabeEnum-Enum)|null|boolean|integer|float|string**
 
 
 
@@ -518,7 +518,7 @@ This is the integer bitset implementation.
 
 ### getValues
 
-    array<mixed,mixed> MabeEnum\EnumSet::getValues()
+    array<mixed,null>|array<mixed,boolean>|array<mixed,integer>|array<mixed,float>|array<mixed,string> MabeEnum\EnumSet::getValues()
 
 Get values of the defined enumerators as array
 
@@ -731,7 +731,7 @@ Set a bit at the given ordinal number
 
 
 #### Arguments
-* $ordinal **integer** - &lt;p&gt;Ordinal number of bit to set&lt;/p&gt;
+* $ordinal **integer** - &lt;p&gt;Ordnal number of bit to set&lt;/p&gt;
 * $bit **boolean** - &lt;p&gt;The bit to set&lt;/p&gt;
 
 
@@ -748,7 +748,7 @@ This is the binary bitset implementation.
 
 
 #### Arguments
-* $ordinal **integer** - &lt;p&gt;Ordinal number of bit to set&lt;/p&gt;
+* $ordinal **integer** - &lt;p&gt;Ordnal number of bit to set&lt;/p&gt;
 
 
 
@@ -764,7 +764,7 @@ This is the binary bitset implementation.
 
 
 #### Arguments
-* $ordinal **integer** - &lt;p&gt;Ordinal number of bit to set&lt;/p&gt;
+* $ordinal **integer** - &lt;p&gt;Ordnal number of bit to set&lt;/p&gt;
 
 
 
