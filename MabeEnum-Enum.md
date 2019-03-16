@@ -44,7 +44,19 @@ The ordinal number of the enumerator
 
     private array $constants = array()
 
-An array of available constants by class
+A map of enumerator names and values by enumeration class
+
+
+
+* Visibility: **private**
+* This property is **static**.
+
+
+### $names
+
+    private array $names = array()
+
+A List of available enumerator names by enumeration class
 
 
 
@@ -70,7 +82,7 @@ Methods
 
 ### __construct
 
-    mixed MabeEnum\Enum::__construct(null|boolean|integer|float|string $value, integer|null $ordinal)
+    mixed MabeEnum\Enum::__construct(null|boolean|integer|float|string|array $value, integer|null $ordinal)
 
 Constructor
 
@@ -80,7 +92,7 @@ Constructor
 
 
 #### Arguments
-* $value **null|boolean|integer|float|string** - &lt;p&gt;The value of the enumerator&lt;/p&gt;
+* $value **null|boolean|integer|float|string|array** - &lt;p&gt;The value of the enumerator&lt;/p&gt;
 * $ordinal **integer|null** - &lt;p&gt;The ordinal number of the enumerator&lt;/p&gt;
 
 
@@ -139,7 +151,7 @@ Get the name of the enumerator
 
 ### getValue
 
-    null|boolean|integer|float|string MabeEnum\Enum::getValue()
+    null|boolean|integer|float|string|array MabeEnum\Enum::getValue()
 
 Get the value of the enumerator
 
@@ -194,9 +206,9 @@ Compare this enumerator against another and check if it's the same.
 
 ### get
 
-    static MabeEnum\Enum::get(static|null|boolean|integer|float|string $value)
+    static MabeEnum\Enum::get(static|null|boolean|integer|float|string|array $enumerator)
 
-Get an enumerator instance of the given value or instance
+Get an enumerator instance of the given enumerator value or instance
 
 
 
@@ -205,13 +217,13 @@ Get an enumerator instance of the given value or instance
 
 
 #### Arguments
-* $value **static|null|boolean|integer|float|string**
+* $enumerator **static|null|boolean|integer|float|string|array**
 
 
 
 ### byValue
 
-    static MabeEnum\Enum::byValue(mixed $value)
+    static MabeEnum\Enum::byValue(null|boolean|integer|float|string|array $value)
 
 Get an enumerator instance by the given value
 
@@ -222,7 +234,7 @@ Get an enumerator instance by the given value
 
 
 #### Arguments
-* $value **mixed**
+* $value **null|boolean|integer|float|string|array**
 
 
 
@@ -257,54 +269,6 @@ Get an enumeration instance by the given ordinal number
 
 #### Arguments
 * $ordinal **integer** - &lt;p&gt;The ordinal number or the enumerator&lt;/p&gt;
-
-
-
-### getByName
-
-    static MabeEnum\Enum::getByName(string $name)
-
-Get an enumerator instance by the given name
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $name **string** - &lt;p&gt;The name of the enumerator&lt;/p&gt;
-
-
-
-### getByOrdinal
-
-    static MabeEnum\Enum::getByOrdinal(integer $ordinal)
-
-Get an enumeration instance by the given ordinal number
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $ordinal **integer** - &lt;p&gt;The ordinal number or the enumerator&lt;/p&gt;
-
-
-
-### clear
-
-    void MabeEnum\Enum::clear()
-
-Clear all instantiated enumerators of the called class
-
-NOTE: This can break singleton behavior ... use it with caution!
-
-* Visibility: **public**
-* This method is **static**.
-
 
 
 
@@ -352,9 +316,9 @@ Get a list of enumerator names ordered by ordinal number
 
 ### getOrdinals
 
-    mixed MabeEnum\Enum::getOrdinals()
+    array<mixed,integer> MabeEnum\Enum::getOrdinals()
 
-
+Get a list of enumerator ordinal numbers
 
 
 
@@ -380,9 +344,9 @@ Get all available constants of the called class
 
 ### has
 
-    boolean MabeEnum\Enum::has(static|null|boolean|integer|float|string $value)
+    boolean MabeEnum\Enum::has(static|null|boolean|integer|float|string|array $enumerator)
 
-Is the given enumerator part of this enumeration
+Test if the given enumerator is part of this enumeration
 
 
 
@@ -391,7 +355,41 @@ Is the given enumerator part of this enumeration
 
 
 #### Arguments
-* $value **static|null|boolean|integer|float|string**
+* $enumerator **static|null|boolean|integer|float|string|array**
+
+
+
+### hasValue
+
+    boolean MabeEnum\Enum::hasValue(null|boolean|integer|float|string|array $value)
+
+Test if the given enumerator value is part of this enumeration
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* $value **null|boolean|integer|float|string|array**
+
+
+
+### hasName
+
+    boolean MabeEnum\Enum::hasName(string $name)
+
+Test if the given enumerator name is part of this enumeration
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* $name **string**
 
 
 
@@ -399,7 +397,7 @@ Is the given enumerator part of this enumeration
 
     array MabeEnum\Enum::detectConstants(string $class)
 
-Detect all available constants by the given class
+Detect all public available constants of given enumeration class
 
 
 
@@ -409,6 +407,23 @@ Detect all available constants by the given class
 
 #### Arguments
 * $class **string**
+
+
+
+### noAmbiguousValues
+
+    boolean MabeEnum\Enum::noAmbiguousValues(array $constants)
+
+Test that the given constants does not contain ambiguous values
+
+
+
+* Visibility: **private**
+* This method is **static**.
+
+
+#### Arguments
+* $constants **array**
 
 
 
@@ -426,7 +441,7 @@ with the same name of a defined enumerator.
 
 
 #### Arguments
-* $method **string** - &lt;p&gt;The name of the enumeraotr (called as method)&lt;/p&gt;
+* $method **string** - &lt;p&gt;The name of the enumerator (called as method)&lt;/p&gt;
 * $args **array** - &lt;p&gt;There should be no arguments&lt;/p&gt;
 
 
