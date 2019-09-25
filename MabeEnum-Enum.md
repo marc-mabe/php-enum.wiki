@@ -342,6 +342,23 @@ Get all available constants of the called class
 
 
 
+### noAmbiguousValues
+
+    boolean MabeEnum\Enum::noAmbiguousValues(array $constants)
+
+Test that the given constants does not contain ambiguous values
+
+
+
+* Visibility: **private**
+* This method is **static**.
+
+
+#### Arguments
+* $constants **array**
+
+
+
 ### has
 
     boolean MabeEnum\Enum::has(static|null|boolean|integer|float|string|array $enumerator)
@@ -390,40 +407,6 @@ Test if the given enumerator name is part of this enumeration
 
 #### Arguments
 * $name **string**
-
-
-
-### detectConstants
-
-    array MabeEnum\Enum::detectConstants(string $class)
-
-Detect all public available constants of given enumeration class
-
-
-
-* Visibility: **private**
-* This method is **static**.
-
-
-#### Arguments
-* $class **string**
-
-
-
-### noAmbiguousValues
-
-    boolean MabeEnum\Enum::noAmbiguousValues(array $constants)
-
-Test that the given constants does not contain ambiguous values
-
-
-
-* Visibility: **private**
-* This method is **static**.
-
-
-#### Arguments
-* $constants **array**
 
 
 
