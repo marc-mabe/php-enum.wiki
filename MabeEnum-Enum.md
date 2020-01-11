@@ -288,7 +288,7 @@ Get a list of enumerator instances ordered by ordinal number
 
 ### getValues
 
-    \MabeEnum\array<null|boolean|integer|float|string|\MabeEnum\mixed[]> MabeEnum\Enum::getValues()
+    \MabeEnum\(null|boolean|integer|float|string|array<mixed,\MabeEnum\mixed[])> MabeEnum\Enum::getValues()
 
 Get a list of enumerator values ordered by ordinal number
 
