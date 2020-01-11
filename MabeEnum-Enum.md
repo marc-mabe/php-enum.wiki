@@ -82,7 +82,7 @@ Methods
 
 ### __construct
 
-    mixed MabeEnum\Enum::__construct(null|boolean|integer|float|string|array<mixed,mixed> $value, integer|null $ordinal)
+    mixed MabeEnum\Enum::__construct(null|boolean|integer|float|string|\MabeEnum\array<int|\MabeEnum\string, $value, integer|null $ordinal)
 
 Constructor
 
@@ -92,7 +92,7 @@ Constructor
 
 
 #### Arguments
-* $value **null|boolean|integer|float|string|array&lt;mixed,mixed&gt;** - &lt;p&gt;The value of the enumerator&lt;/p&gt;
+* $value **null|boolean|integer|float|string|MabeEnum\array&lt;int|MabeEnum\string,** - &lt;p&gt;mixed&gt; $value   The value of the enumerator&lt;/p&gt;
 * $ordinal **integer|null** - &lt;p&gt;The ordinal number of the enumerator&lt;/p&gt;
 
 
@@ -151,7 +151,7 @@ Get the name of the enumerator
 
 ### getValue
 
-    null|boolean|integer|float|string|array<mixed,mixed> MabeEnum\Enum::getValue()
+    null|boolean|integer|float|string|\MabeEnum\array<int|\MabeEnum\string, MabeEnum\Enum::getValue()
 
 Get the value of the enumerator
 
@@ -190,7 +190,7 @@ Get the ordinal number of the enumerator
 
 ### is
 
-    boolean MabeEnum\Enum::is(static|null|boolean|integer|float|string|array<mixed,mixed> $enumerator)
+    boolean MabeEnum\Enum::is(static|null|boolean|integer|float|string|\MabeEnum\array<int|\MabeEnum\string, $enumerator)
 
 Compare this enumerator against another and check if it's the same.
 
@@ -200,13 +200,13 @@ Compare this enumerator against another and check if it's the same.
 
 
 #### Arguments
-* $enumerator **static|null|boolean|integer|float|string|array&lt;mixed,mixed&gt;** - &lt;p&gt;An enumerator object or value&lt;/p&gt;
+* $enumerator **static|null|boolean|integer|float|string|MabeEnum\array&lt;int|MabeEnum\string,** - &lt;p&gt;mixed&gt; $enumerator An enumerator object or value&lt;/p&gt;
 
 
 
 ### get
 
-    static MabeEnum\Enum::get(static|null|boolean|integer|float|string|array<mixed,mixed> $enumerator)
+    static MabeEnum\Enum::get(static|null|boolean|integer|float|string|\MabeEnum\array<int|\MabeEnum\string, $enumerator)
 
 Get an enumerator instance of the given enumerator value or instance
 
@@ -217,13 +217,13 @@ Get an enumerator instance of the given enumerator value or instance
 
 
 #### Arguments
-* $enumerator **static|null|boolean|integer|float|string|array&lt;mixed,mixed&gt;** - &lt;p&gt;An enumerator object or value&lt;/p&gt;
+* $enumerator **static|null|boolean|integer|float|string|MabeEnum\array&lt;int|MabeEnum\string,** - &lt;p&gt;mixed&gt; $enumerator An enumerator object or value&lt;/p&gt;
 
 
 
 ### byValue
 
-    static MabeEnum\Enum::byValue(null|boolean|integer|float|string|array<mixed,mixed> $value)
+    static MabeEnum\Enum::byValue(null|boolean|integer|float|string|\MabeEnum\array<int|\MabeEnum\string, $value)
 
 Get an enumerator instance by the given value
 
@@ -234,7 +234,7 @@ Get an enumerator instance by the given value
 
 
 #### Arguments
-* $value **null|boolean|integer|float|string|array&lt;mixed,mixed&gt;** - &lt;p&gt;Enumerator value&lt;/p&gt;
+* $value **null|boolean|integer|float|string|MabeEnum\array&lt;int|MabeEnum\string,** - &lt;p&gt;mixed&gt; $value Enumerator value&lt;/p&gt;
 
 
 
@@ -288,7 +288,7 @@ Get a list of enumerator instances ordered by ordinal number
 
 ### getValues
 
-    \MabeEnum\(null|boolean|integer|float|string|array<mixed,\MabeEnum\mixed[])> MabeEnum\Enum::getValues()
+    \MabeEnum\(null|boolean|integer|float|string|\MabeEnum\array<int|\MabeEnum\string, MabeEnum\Enum::getValues()
 
 Get a list of enumerator values ordered by ordinal number
 
@@ -355,13 +355,13 @@ Test that the given constants does not contain ambiguous values
 
 
 #### Arguments
-* $constants **MabeEnum\array&lt;string,** - &lt;p&gt;null|bool|int|float|string|mixed[]&gt; $constants&lt;/p&gt;
+* $constants **MabeEnum\array&lt;string,** - &lt;p&gt;null|bool|int|float|string|array&lt;int|string, mixed&gt;&gt; $constants&lt;/p&gt;
 
 
 
 ### has
 
-    boolean MabeEnum\Enum::has(static|null|boolean|integer|float|string|array<mixed,mixed> $enumerator)
+    boolean MabeEnum\Enum::has(static|null|boolean|integer|float|string|\MabeEnum\array<int|\MabeEnum\string, $enumerator)
 
 Test if the given enumerator is part of this enumeration
 
@@ -372,13 +372,13 @@ Test if the given enumerator is part of this enumeration
 
 
 #### Arguments
-* $enumerator **static|null|boolean|integer|float|string|array&lt;mixed,mixed&gt;**
+* $enumerator **static|null|boolean|integer|float|string|MabeEnum\array&lt;int|MabeEnum\string,** - &lt;p&gt;mixed&gt; $enumerator&lt;/p&gt;
 
 
 
 ### hasValue
 
-    boolean MabeEnum\Enum::hasValue(null|boolean|integer|float|string|array<mixed,mixed> $value)
+    boolean MabeEnum\Enum::hasValue(null|boolean|integer|float|string|\MabeEnum\array<int|\MabeEnum\string, $value)
 
 Test if the given enumerator value is part of this enumeration
 
@@ -389,7 +389,7 @@ Test if the given enumerator value is part of this enumeration
 
 
 #### Arguments
-* $value **null|boolean|integer|float|string|array&lt;mixed,mixed&gt;**
+* $value **null|boolean|integer|float|string|MabeEnum\array&lt;int|MabeEnum\string,** - &lt;p&gt;mixed&gt; $value&lt;/p&gt;
 
 
 
