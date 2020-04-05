@@ -330,7 +330,7 @@ Get a list of enumerator ordinal numbers
 
 ### getConstants
 
-    array MabeEnum\Enum::getConstants()
+    array<mixed,mixed> MabeEnum\Enum::getConstants()
 
 Get all available constants of the called class
 
